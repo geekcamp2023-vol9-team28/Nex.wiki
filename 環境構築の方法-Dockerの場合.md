@@ -8,6 +8,21 @@ Dockerを使った環境構築には、もちろんのことDockerのインス�
 docker-compose up
 ```
 
-2. Next.jsが起動できたかを確認
+2. /web に .env.development.localを追加
+```code
+SECRET_COOKIE_PASSWORD=
+NEXT_PUBLIC_SITE_URL=http://localhost:3000
+NEXT_PUBLIC_API_ENDPOINT="http://localhost:8000"
+API_ENDPOINT="http://api:8000"
+```
+
+3. /api に .env を追加
+```code
+API_GOOGLE_CLIENT_ID=
+API_GOOGLE_CLIENT_SECRET=
+API_RELOAD=true
+```
+
+4. Next.jsが起動できたかを確認
 
 `http://localhost:3000/` にアクセスして、コンパイルを終わるまで待つと無事に画面が表示されると思います。
