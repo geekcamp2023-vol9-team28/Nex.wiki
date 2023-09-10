@@ -9,6 +9,7 @@ docker-compose up
 ```
 
 2. /web に .env.development.localを追加
+`SECRET_COOKIE_PASSWORD`にクッキーのパスワードを書いてください
 ```code
 SECRET_COOKIE_PASSWORD=
 NEXT_PUBLIC_SITE_URL=http://localhost:3000
@@ -17,6 +18,7 @@ API_ENDPOINT="http://api:8000"
 ```
 
 3. /api に .env を追加
+Google認証するための`client_id`と`client_secret`を入れてください
 ```code
 API_GOOGLE_CLIENT_ID=
 API_GOOGLE_CLIENT_SECRET=
